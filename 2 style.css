@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #fcecec;
+  color: #4a2c2c;
+}
+
+section {
+  padding: 60px;
+  max-width: 800px;
+  margin: auto;
+}
+
+#capa {
+  text-align: center;
+  background: #f7caca;
+}
+
+h1 {
+  font-size: 48px;
+}
+
+h2 {
+  border-left: 5px solid #d16c6c;
+  padding-left: 10px;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+}
+
+.timeline li {
+  margin-bottom: 10px;
+}
+
+.cartas p {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #d16c6c;
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b25555;
+}
